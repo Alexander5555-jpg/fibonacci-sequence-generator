@@ -1,6 +1,6 @@
 # Fibonacci Sequence Generator
 
-#### A simple Python program that generates the Fibonacci sequence using an iterative approach.
+#### Simple Python program that generates the Fibonacci sequence using an iterative approach.
 
 ## Features
 
