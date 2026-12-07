@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 """
-    Fibonacci Sequence Generator: A simple Python program that generates the Fibonacci sequence using an iterative approach.
+    Fibonacci Sequence Generator: Simple Python program that generates the Fibonacci sequence using an iterative approach.
 
     Copyright (C) 2026 Alexander Bartek <dev.alexander3892@proton.me>
 
